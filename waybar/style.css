@@ -47,7 +47,7 @@ window#waybar {
 #workspaces button:only-child {
     border-radius: 15px;
     margin-left: 6px;
-    margin-right: 6px;
+    margin-right: 0px;
 }
 
 
