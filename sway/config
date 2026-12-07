@@ -247,6 +247,7 @@ bindsym $mod+r mode "resize"
 #     }
 # }
 exec --no-startup-id waybar
+exec mako
 
 
 gaps outer 0
@@ -254,6 +255,12 @@ gaps inner 8
 
 default_border pixel 2
 default_floating_border pixel 2
+
+client.focused           #cba6f7 #1e1e2e #cdd6f4 #cba6f7 #cba6f7
+client.focused_inactive  #cba6f7 #1e1e2e #cdd6f4 #cba6f7 #cba6f7
+client.unfocused         #1e1e2e #1e1e2e #cdd6f4 #cba6f7 #1e1e2e
+client.urgent            #fab387 #1e1e2e #cdd6f4 #cba6f7 #fab387
+client.placeholder       #fab387 #1e1e2e #cdd6f4 #cba6f7 #fab387
 
 corner_radius 6
 
