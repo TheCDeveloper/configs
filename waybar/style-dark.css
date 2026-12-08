@@ -14,7 +14,7 @@ window#waybar {
     background-color: #1e1e2e;
 
     border: none;
-    border-radius: 4px;
+    border-radius: 6px;
 
     margin: 6px 2px 0px 2px;
     padding: 2px 6px;
@@ -82,7 +82,7 @@ window#waybar {
 #memory {
     color: #d9e0ee;
     background-color: #1e1e2e;
-    border-radius: 15px 4px 4px 15px;
+    border-radius: 15px 6px 6px 15px;
     
     font-size: 10pt;
 
@@ -93,7 +93,7 @@ window#waybar {
 #custom-theme {
     color: #89b4fa;
     background-color: #1e1e2e;
-    border-radius: 4px 15px 15px 4px;
+    border-radius: 6px 15px 15px 6px;
     
     font-size: 10pt;
 
